@@ -1,1 +1,9 @@
-Welcome to the grcentral wiki!
+Полезные статьи
+* [Установка GRCentral](/lumian/grcentral/wiki/Установка-GRCentral)
+
+Настройка GRCentral для работы
+* Модели телефонов
+* Прошивки
+* Шаблоны параметров
+* VoIP серверы
+* Телефоны и SIP аккаунты
