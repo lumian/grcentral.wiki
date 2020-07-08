@@ -1,7 +1,7 @@
 Полезные статьи
 * [Установка GRCentral](/lumian/grcentral/wiki/Установка-GRCentral)
 
-Настройка GRCentral для работы
+Работа с GRCentral:
 * Модели телефонов
 * [Прошивки](/lumian/grcentral/wiki/Прошивки)
 * Шаблоны параметров
