@@ -1,5 +1,5 @@
 Полезные статьи
-* [Установка GRCentral](Установка_GRCentral)
+* [Установка GRCentral](Установка-GRCentral)
 
 Работа с GRCentral:
 * Модели телефонов
