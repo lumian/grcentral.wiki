@@ -10,6 +10,13 @@
 ```php
 // Автоматическое добавление аппаратов в базу данных при обращении к серверу (TRUE или FALSE)
 $config['provisioning']['auto_add_devices'] = TRUE;
+
+// Обновлять аппараты только если они присутствуют в БД и активированы (TRUE or FALSE)
+$config['provisioning']['fw_update_only_friend'] = TRUE;
+
+// Логин и пароль для входа в систему
+$config['auth']['login'] = 'admin';
+$config['auth']['password'] = 'admin';
 ```
 * application\config\database.php
 ```php
