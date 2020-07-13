@@ -10,3 +10,7 @@
 * Шаблоны параметров
 * VoIP серверы
 * Телефоны и SIP аккаунты
+
+Полезные ссылки на ресурсы Grandstream
+* [Шаблоны конфигурационных файлов](http://www.grandstream.com/sites/default/files/Resources/config-template.zip)
+* [Актуальные прошивки](http://grandstream.com/support/firmware)
