@@ -5,6 +5,8 @@
   $config['base_url'] = "http://www.example.com/";
   // Указать язык (на данный момент доступен только russian)
   $config['language'] = "russian";
+  // Указать домен вашего сайта
+  $config['cookie_domain']	= 'www.example.com';
   ```
 * application\config\grcentral.php
 ```php
