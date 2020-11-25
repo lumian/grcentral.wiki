@@ -27,7 +27,7 @@ _Обязательным является заполнение только р�
 После редактирования аккаунтов, необходимо нажать на кнопку "Применить настройки" в верхнем правом углу. [Подробнее](Применение-параметров).
 
 ## Скриншоты раздела
-### Информация о телефоне (активированный и настроенный)
-![Информация о телефоне](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/devices_info_work.png)
+### Информация об устройстве
+![Информация об устройстве](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/devices_info_work.png)
 ### Редактор аккаунтов
 ![Редактор аккаунтов](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/devices_info_accounts_edit.png)
