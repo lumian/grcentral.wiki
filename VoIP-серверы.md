@@ -8,12 +8,13 @@
 * Имя сервера - произвольное имя сервера. Будет отображаться в форме выбора при настройке аккаунтов.
 * Описание - произвольное описание. Отображается только в списке серверов.
 * Адрес сервера - IP или DNS имя VoIP сервера для соединения.
+* Номер голосовой почты - номер голосовой почты на указанном сервере для возможности быстрого доступа к голосовой почте пользователя.
 
 ## Применение параметров
 После изменения параметров сервера, необходимо нажать на кнопку "Применить настройки" в верхнем правом углу. [Подробнее](Применение-параметров).
 
 ## Скриншоты раздела
 ### Список серверов
-![Список серверов](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.1/settings_servers_list.png)
+![Список серверов](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/settings_servers_list.png)
 ### Редактирование сервера
-![Редактирование сервера](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.1/settings_servers_edit.png)
+![Редактирование сервера](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/settings_servers_edit.png)
