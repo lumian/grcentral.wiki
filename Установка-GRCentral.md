@@ -9,40 +9,46 @@
   $config['cookie_domain']	= 'www.example.com';
   ```
 * application\config\grcentral.php
-```php
-// Автоматическое добавление аппаратов в базу данных при обращении к серверу (TRUE или FALSE)
-$config['provisioning']['auto_add_devices'] = TRUE;
-
-// Обновлять аппараты только если они присутствуют в БД и активированы (TRUE or FALSE)
-$config['provisioning']['fw_update_only_friend'] = TRUE;
-
-// Логин и пароль для входа в систему
-$config['auth']['login'] = 'admin';
-$config['auth']['password'] = 'admin';
-```
+  ```php
+  // Логин и пароль для входа в систему
+  $config['auth']['login'] = 'admin';
+  $config['auth']['password'] = 'admin';
+  
+  // Сколько дней хранить логи
+  $config['cron']['keep_logs'] = "7";
+  ```
 * application\config\database.php
-```php
-// Настройки базы данных, указать hostname, username, password, database.
-$db['default'] = array(
-	'dsn'      => '',
-	'hostname' => '',
-	'username' => '',
-	'password' => '',
-	'database' => '',
-	'dbdriver' => 'mysqli',
-	'dbprefix' => '',
-	'pconnect' => FALSE,
-	'db_debug' => (ENVIRONMENT !== 'production'),
-	'cache_on' => FALSE,
-	'cachedir' => '',
-	'char_set' => 'utf8',
-	'dbcollat' => 'utf8mb4_general_ci',
-	'swap_pre' => '',
-	'encrypt' => FALSE,
-	'compress' => FALSE,
-	'stricton' => FALSE,
-	'failover' => array(),
-	'save_queries' => TRUE
-);
-```
+  ```php
+  // Настройки базы данных, указать hostname, username, password, database.
+  $db['default'] = array(
+  	'dsn'      => '',
+  	'hostname' => '',
+  	'username' => '',
+  	'password' => '',
+  	'database' => '',
+  	'dbdriver' => 'mysqli',
+  	'dbprefix' => '',
+  	'pconnect' => FALSE,
+  	'db_debug' => (ENVIRONMENT !== 'production'),
+  	'cache_on' => FALSE,
+  	'cachedir' => '',
+  	'char_set' => 'utf8',
+  	'dbcollat' => 'utf8mb4_general_ci',
+  	'swap_pre' => '',
+  	'encrypt' => FALSE,
+  	'compress' => FALSE,
+  	'stricton' => FALSE,
+  	'failover' => array(),
+  	'save_queries' => TRUE
+  );
+  ```
 * Залить дамп из директории sql\install.sql в базу данных
+* Прописать в crontab следующие задания:
+  ```
+  # Автоматическая перегенерация конфигурационных файлов с изменениями (в т.ч. интеграция данных из SIP аккаунтов в телефонную книгу, если включено) - необязательно. Данная функция доступна в интерфейсе по нажатию на кнопку "Применить настройки":
+  */30    *       *       *       *       /usr/bin/php /home/grcentral/www/grcentral.aot.local/index.php cron clicron gencfg
+  # Автоматическая перегенерация XML файла справочника на основе данных, введенных в интерфейсе - обязательно:
+  5       *       *       *       *       /usr/bin/php /home/grcentral/www/grcentral.aot.local/index.php cron clicron genpb
+  # Автоматическая очистка логов распространения - обязательно, если не хотите погрязнуть в тонне логов:
+  10      1       *       *       *       /usr/bin/php /home/grcentral/www/grcentral.aot.local/index.php cron clicron clean_logs
+  ```
