@@ -46,9 +46,11 @@
 * Прописать в crontab следующие задания:
   ```
   # Автоматическая перегенерация конфигурационных файлов с изменениями (в т.ч. интеграция данных из SIP аккаунтов в телефонную книгу, если включено) - необязательно. Данная функция доступна в интерфейсе по нажатию на кнопку "Применить настройки":
-  */30    *       *       *       *       /usr/bin/php /home/grcentral/www/grcentral.aot.local/index.php cron clicron gencfg
+  */30    *       *       *       *       /usr/bin/php /path/to/web/root/index.php cron clicron gencfg >/dev/null
   # Автоматическая перегенерация XML файла справочника на основе данных, введенных в интерфейсе - обязательно:
-  5       *       *       *       *       /usr/bin/php /home/grcentral/www/grcentral.aot.local/index.php cron clicron genpb
+  5       *       *       *       *       /usr/bin/php /path/to/web/root/index.php cron clicron genpb >/dev/null
   # Автоматическая очистка логов распространения - обязательно, если не хотите погрязнуть в тонне логов:
-  10      1       *       *       *       /usr/bin/php /home/grcentral/www/grcentral.aot.local/index.php cron clicron clean_logs
+  10      1       *       *       *       /usr/bin/php /path/to/web/root/index.php cron clicron clean_logs >/dev/null
+  # Проверка доступности устройств (v0.3):
+  */5     *       *       *       *       /usr/bin/php /path/to/web/root/index.php cron clicron ping_devices >/dev/null
   ```
