@@ -101,12 +101,41 @@ GET: /api/v1/devices/list/all
 ### Получение списка контактов
 Следующими запросами можно получить полный список контактов или только активных.
 ```
-GET: /api/v1/phonebook/full/all
-GET: /api/v1/phonebook/full/active
+GET: /api/v1/phonebook/list/all
+GET: /api/v1/phonebook/list/active
+```
+Ответ:
+```json
+  {
+    "error": false,
+    "result": {
+      "1": {
+        "first_name": "Иванов",
+        "last_name": "Иван",
+        "phone_work": "100"
+      },
+      "2": {
+        "first_name": "Петров",
+        "last_name": "Федор",
+        "phone_work": "101"
+      }
+    }
+  }
 ```
 
 ### Получение информации по выбранному абоненту по номеру телефона
 Запрос:
 ```
-GET: /api/v1/phonebook/contact/XXX
+GET: /api/v1/phonebook/phone/XXX
+```
+Ответ:
+```json
+  {
+    "error": false,
+    "result": {
+    "first_name": "Иванов",
+    "last_name": "Иван",
+    "phone_work": "100"
+    }
+  }
 ```
