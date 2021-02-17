@@ -96,7 +96,43 @@ GET: /api/v1/devices/list/all
     ]
   }
 ```
-
+### Получение списка моделей устройств
+Следующими запросами можно получить полный список моделей устройств или одной по ID
+```
+GET: /v1/device_models/list/all
+```
+Ответ:
+```json
+  {
+    "error": false,
+    "result": [
+      {
+        "id": "1",
+        "tech_name": "GXP1610",
+        "friendly_name": "Grandstream GXP1610"
+      },
+      {
+        "id": "2",
+        "tech_name": "GXP1620",
+        "friendly_name": "Grandstream GXP1620"
+      }
+    ],
+  }
+```
+```
+GET: /v1/device_models/list/all
+```
+Ответ:
+```json
+  {
+    "error": false,
+    "result": {
+      "id": "1",
+      "tech_name": "GXP1610",
+      "friendly_name": "Grandstream GXP1610"
+    }
+  }
+```
 ## Телефонный справочник
 ### Получение списка контактов
 Следующими запросами можно получить полный список контактов или только активных.
