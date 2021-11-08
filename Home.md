@@ -20,5 +20,5 @@
 * [Совместная работа с WDS сервером или полный автоматизм](Совместная-работа-с-WDS-сервером)
 
 ## Полезные ссылки на ресурсы Grandstream
-* [Шаблоны конфигурационных файлов](http://www.grandstream.com/sites/default/files/Resources/config-template.zip)
-* [Актуальные прошивки](http://grandstream.com/support/firmware)
+* [Шаблоны конфигурационных файлов](https://www.grandstream.com/support/tools?hsLang=en) (раздел Configuration Template)
+* [Актуальные прошивки](https://www.grandstream.com/support/firmware?hsLang=en)
