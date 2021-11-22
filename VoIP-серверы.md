@@ -1,3 +1,5 @@
+`Актуальность документации: v.0.3`
+
 # Управление списком VoIP серверов
 ## Описание
 Список VoIP серверов необходим для упрощенной настройки SIP аккаунтов.
@@ -11,10 +13,10 @@
 * Номер голосовой почты - номер голосовой почты на указанном сервере для возможности быстрого доступа к голосовой почте пользователя.
 
 ## Применение параметров
-После изменения параметров сервера, необходимо нажать на кнопку "Применить настройки" в верхнем правом углу. [Подробнее](Применение-параметров).
+После изменения параметров сервера, необходимо нажать на кнопку "Применить настройки" в верхнем правом углу. [Подробнее](https://github.com/lumian/grcentral/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2).
 
 ## Скриншоты раздела
 ### Список серверов
-![Список серверов](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/settings_servers_list.png)
+![Список серверов](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.3/settings_servers_list.png)
 ### Редактирование сервера
-![Редактирование сервера](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.2/settings_servers_edit.png)
+![Редактирование сервера](https://raw.githubusercontent.com/lumian/grcentral/master/docs/screenshots/v.0.3/settings_servers_edit.png)
