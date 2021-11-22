@@ -1,3 +1,5 @@
+`Актуальность документации: v.0.3`
+
 ## Работа с GRCentral:
 * [Установка GRCentral](Установка-GRCentral)
 * [Обновление GRCentral](Обновление-GRCentral)
