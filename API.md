@@ -1,9 +1,5 @@
+`Актуальность документации: v.0.3`
 
-***
-
-_**Внимание! API доступно начиная с версии GRcentral 0.3.**_
-
-***
 # Общее описание
 API работает по стандартному HTTP протоколу с помощью контроллера [Api.php](https://github.com/lumian/grcentral/blob/master/webui/application/controllers/Api.php). 
 
